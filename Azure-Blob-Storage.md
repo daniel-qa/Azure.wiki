@@ -17,6 +17,8 @@ Blob 主要架構分為三層
 
 ***
 
+* 參考:
+
 BlobEndpoint=https://xxx.blob.core.windows.net/
 
 这个 URL 可以用来访问 Azure Blob 存储服务中的容器和其中的 Blob（文件）。
