@@ -7,8 +7,8 @@ Blob 主要架構分為三層
 
 ![](https://github.com/daniel-qa/Azure/blob/main/PIC/Blob%20%E4%B8%BB%E8%A6%81%E6%9E%B6%E6%A7%8B%E5%88%86%E7%82%BA%E4%B8%89%E5%B1%A4.png?raw=true)
 
-1 儲存體帳戶 (storage account)：表示一個倉庫帳號，一個使用者可以創間多個儲存體帳戶
+1 **儲存體帳戶 (storage account)**：表示一個倉庫帳號，一個使用者可以創間多個儲存體帳戶
 
-2 容器 (container)：類似於硬碟的概念，在一個 storage account 可以有多個 container，用來區分不同用途的檔案
+2 **容器 (container)**：類似於硬碟的概念，在一個 storage account 可以有多個 container，用來區分不同用途的檔案
 
-3 Blob (檔案或資料)：類似於檔案系統的檔案，並且可以有資料夾多層式的階層來做更進一步的分類
+3 **Blob (檔案或資料)**：類似於檔案系統的檔案，並且可以有資料夾多層式的階層來做更進一步的分類
