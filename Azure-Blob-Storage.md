@@ -38,6 +38,9 @@ Visual Studio Code 可與 [Azure Functions Core 工具](https://learn.microsoft.
 
 ![](https://github.com/daniel-qa/Azure/blob/main/PIC/%E9%81%B8%E5%8F%96%E9%80%A3%E7%B7%9A%E6%96%B9%E6%B3%95-%E5%85%B1%E7%94%A8%E5%AD%98%E5%8F%96%E7%B0%BD%E7%AB%A0%20URL%20(SAS).png?raw=true)
 
+6. 輸入連線資訊
+
+![](https://github.com/daniel-qa/Azure/blob/main/PIC/%E8%BC%B8%E5%85%A5%E9%80%A3%E7%B7%9A%E8%B3%87%E8%A8%8A.png?raw=true)
 
 ***
 ## 參考:
