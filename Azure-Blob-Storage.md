@@ -18,9 +18,21 @@ Visual Studio Code 可與 [Azure Functions Core 工具](https://learn.microsoft.
 ==> 要先安裝「[Azure 儲存體總管](https://storageexplorer.com/)」
 
 
-執行 [Azure 儲存體總管](https://storageexplorer.com/) 工具，選取左側的連線圖示，然後選取 [新增帳戶]。
+1 .執行 [Azure 儲存體總管](https://storageexplorer.com/) 工具，選取左側的連線圖示，然後選取 [新增帳戶]。
 
 ![](https://learn.microsoft.com/zh-tw/azure/includes/media/functions-storage-explorer-connect/storage-explorer-add-account.png)
+
+
+2 .在 [連線] 對話方塊中，選擇 [新增 Azure 帳戶]，選擇您的 [Azure 環境]，然後選取 [登入]。
+
+![](https://learn.microsoft.com/zh-tw/azure/includes/media/functions-storage-explorer-connect/storage-explorer-connect-azure-account.png)
+
+
+
+
+
+
+
 ***
 ## 參考:
 
