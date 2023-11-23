@@ -25,6 +25,11 @@ Blob 主要架構分為三層
 
  * [**使用共用存取簽章的時機**](https://learn.microsoft.com/zh-tw/azure/storage/common/storage-sas-overview#when-to-use-a-shared-access-signature)
 
+```
+SAS 很實用的一個常見案例，就是讓使用者在您的儲存體帳戶中讀取和寫入其資料的服務。
+```
+
+
 BlobEndpoint=https://xxx.blob.core.windows.net/
 
 这个 URL 可以用来访问 Azure Blob 存储服务中的容器和其中的 Blob（文件）。
