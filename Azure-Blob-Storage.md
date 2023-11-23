@@ -54,12 +54,13 @@ https://xxx.blob.core.windows.net?sv=2023-01-03&ss=b&srt=sco&st=2023-11-23T01%3A
 
 要把下面的字組，組成上面的格式
 
-> "SharedAccessSignature=" 不需要
+ "SharedAccessSignature=" 不需要
 
 ***
 SharedAccessSignature=sv=2023-01-03&ss=b&srt=sco&st=2023-11-23T01%3A30%3A05Z&se=2024-12-25T01%3A30%3A00Z&sp=rl&sig=IkIMM%2B%2BUuzhBEyMdMS%2BVf2zp6vZO5nva7NhEDz1zw1k%3D;BlobEndpoint=https://xxx.blob.core.windows.net/;
 ***
 
+https://xxx.blob.core.windows.net/ : Blob  端點
 
 
 
