@@ -7,12 +7,11 @@
 
 * [使用 Visual Studio Code 將 Azure Functions 連線至 Azure 儲存體](https://learn.microsoft.com/zh-tw/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code?tabs=isolated-process%2Cv1&pivots=programming-language-csharp)
 
-
+Visual Studio Code 可與 [Azure Functions Core 工具](https://learn.microsoft.com/zh-tw/azure/azure-functions/functions-run-local)整合，讓您能夠先在本機開發電腦上執行此專案，再發佈至 Azure。 如果您尚未在本機安裝 Core Tools，系統會提示您在第一次執行專案時安裝它。
 
 
 ***
-
-* 參考:
+## 參考:
 
 
 * [**共用存取簽章（SAS）**](https://learn.microsoft.com/zh-tw/azure/storage/blobs/quickstart-storage-explorer#generate-a-shared-access-signature)
