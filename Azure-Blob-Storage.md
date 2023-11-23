@@ -14,6 +14,11 @@ Blob 主要架構分為三層
 3 **Blob (檔案或資料)**：類似於檔案系統的檔案，並且可以有資料夾多層式的階層來做更進一步的分類
 
 
+## 存取 Azure Blob Storage
+
+### [使用 Visual Studio Code 將 Azure Functions 連線至 Azure 儲存體](https://learn.microsoft.com/zh-tw/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code?tabs=isolated-process%2Cv1&pivots=programming-language-csharp)
+
+
 
 ***
 
