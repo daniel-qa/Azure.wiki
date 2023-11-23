@@ -62,7 +62,7 @@ SharedAccessSignature=sv=2023-01-03&ss=b&srt=sco&st=2023-11-23T01%3A30%3A05Z&se=
 
 https://xxx.blob.core.windows.net/ : Blob  端點 (BlobEndpoint)
 
-haredAccessSignature=sv=2023-01-03....  : SharedAccessSignature
+sv=2023-01-03....  : SharedAccessSignature
 
 
 ***
