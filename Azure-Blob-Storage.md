@@ -9,6 +9,11 @@
 
 Visual Studio Code 可與 [Azure Functions Core 工具](https://learn.microsoft.com/zh-tw/azure/azure-functions/functions-run-local)整合，讓您能夠先在本機開發電腦上執行此專案，再發佈至 Azure。 如果您尚未在本機安裝 Core Tools，系統會提示您在第一次執行專案時安裝它。
 
+將儲存體總管連線到您的帳戶
+如果您已經安裝Azure 儲存體總管並將其連線到您的 Azure 帳戶，請略過本節。
+
+執行 [Azure 儲存體總管](https://storageexplorer.com/) 工具，選取左側的連線圖示，然後選取 [新增帳戶]。
+
 
 ***
 ## 參考:
