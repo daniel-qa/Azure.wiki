@@ -42,6 +42,14 @@ Visual Studio Code 可與 [Azure Functions Core 工具](https://learn.microsoft.
 
 ![](https://github.com/daniel-qa/Azure/blob/main/PIC/%E8%BC%B8%E5%85%A5%E9%80%A3%E7%B7%9A%E8%B3%87%E8%A8%8A.png?raw=true)
 
+
+SAS URL 格式範例
+
+```
+https://xxx.blob.core.windows.net?sv=2023-01-03&ss=b&srt=sco&st=2023-11-23T01%3A30%3A05Z&se=2024-12-25T01%3A30%3A00Z&sp=rl&sig=IkIMM%2B%2BUuzhBEyMdMS%2BVf2zp6vZO5;BlobEndpoint=https://xxx.blob.core.windows.net/;
+```
+
+
 ***
 ## 參考:
 
