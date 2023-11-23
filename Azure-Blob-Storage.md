@@ -3,6 +3,13 @@
 ## [Azure Blob Storage 基本介紹]()
 
 
+## 存取 Azure Blob Storage
+
+### [使用 Visual Studio Code 將 Azure Functions 連線至 Azure 儲存體](https://learn.microsoft.com/zh-tw/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code?tabs=isolated-process%2Cv1&pivots=programming-language-csharp)
+
+
+
+
 ***
 
 * 參考:
