@@ -23,6 +23,7 @@ Blob 主要架構分為三層
 * [**共用存取簽章（SAS）**](https://learn.microsoft.com/zh-tw/azure/storage/blobs/quickstart-storage-explorer#generate-a-shared-access-signature)
 
 
+ * [**使用共用存取簽章的時機**](https://learn.microsoft.com/zh-tw/azure/storage/common/storage-sas-overview#when-to-use-a-shared-access-signature)
 
 BlobEndpoint=https://xxx.blob.core.windows.net/
 
