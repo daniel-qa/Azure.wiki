@@ -1,6 +1,6 @@
 # Azure Blob Storage
 
-## [Azure Blob Storage 基本介紹]()
+## [Azure Blob Storage 基本介紹](https://github.com/daniel-qa/Azure/wiki/Azure-Blob-Storage-%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9)
 
 
 ## 存取 Azure Blob Storage
