@@ -12,6 +12,9 @@ Visual Studio Code 可與 [Azure Functions Core 工具](https://learn.microsoft.
 將儲存體總管連線到您的帳戶
 如果您已經安裝Azure 儲存體總管並將其連線到您的 Azure 帳戶，請略過本節。
 
+==> 要先安裝「[Azure 儲存體總管](https://storageexplorer.com/)」
+
+
 執行 [Azure 儲存體總管](https://storageexplorer.com/) 工具，選取左側的連線圖示，然後選取 [新增帳戶]。
 
 
