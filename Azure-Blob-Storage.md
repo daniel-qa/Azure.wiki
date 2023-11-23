@@ -12,3 +12,12 @@ Blob 主要架構分為三層
 2 **容器 (container)**：類似於硬碟的概念，在一個 storage account 可以有多個 container，用來區分不同用途的檔案
 
 3 **Blob (檔案或資料)**：類似於檔案系統的檔案，並且可以有資料夾多層式的階層來做更進一步的分類
+
+
+
+***
+
+BlobEndpoint=https://xxx.blob.core.windows.net/
+
+这个 URL 可以用来访问 Azure Blob 存储服务中的容器和其中的 Blob（文件）。
+
