@@ -1,7 +1,7 @@
 # Azure Blob Storage
 
 ```
-可以使用 [Azure 儲存體總管](https://storageexplorer.com/)，輸入 SAS 來連線 Azure Blob
+可以使用 [Azure 儲存體總管](https://storageexplorer.com/)，輸入 SAS 來連線 Azure Blob 。
 ```
 ## [Azure Blob Storage 基本介紹](https://github.com/daniel-qa/Azure/wiki/Azure-Blob-Storage-%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9)
 
