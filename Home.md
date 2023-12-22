@@ -7,4 +7,4 @@ Welcome to the Azure wiki!
 
 
 
-* [Windows ssh連線 ECS VM]
+* [Windows ssh連線 Linux VM]()
