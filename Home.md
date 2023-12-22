@@ -7,4 +7,4 @@ Welcome to the Azure wiki!
 
 
 
-* [Windows ssh連線 Linux VM]()
+* [Windows ssh連線 Linux VM](https://github.com/daniel-qa/Azure/wiki/Windows-ssh%E9%80%A3%E7%B7%9A-Linux-VM)
