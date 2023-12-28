@@ -1,9 +1,24 @@
 # Azure Blob Storage
 
-```
-不行的話，試試連接字串;或多試試其他選項
 
 ```
+連接字串，可以存取整個 Blob
+
+可以連接，和讀取，但下載有問題
+
+故使用「Blob 容器和目錄」的選項
+
+並使用 SAS URL 的進行連接 Blob
+
+SAS URL, 需拆成為特殊格式
+
+https://xxx.blob.core.windows.net?sv=UuzhBEyMdMS%2BVf2zp6vZO5...;BlobEndpoint=https://xxx.blob.core.windows.net/; 
+
+端點 (BlobEndpoint)
+
+```
+
+不行的話，試試連接字串;或多試試其他選項
 
 ```
 可以使用 [Azure 儲存體總管](https://storageexplorer.com/)，輸入 SAS 來連線 Azure Blob 。
