@@ -48,6 +48,12 @@ Visual Studio Code 可與 [Azure Functions Core 工具](https://learn.microsoft.
 ![](https://github.com/daniel-qa/Azure/blob/main/PIC/%E9%80%A3%E6%8E%A5%E5%AD%97%E4%B8%B2.png?raw=true)
 
 
+
+***
+
+> 下面是 SAS URL 的參數參考，一般直接使用連接字串就可以
+
+
 SAS URL 格式範例
 
 ***
@@ -72,7 +78,7 @@ sv=2023-01-03....  : SharedAccessSignature
 
 ***
 
-> 下面是 SAS URL 的參數參考，一般直接使用連接字串就可以
+
 
 ##  參考:
 
