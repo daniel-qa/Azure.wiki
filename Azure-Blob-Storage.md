@@ -45,7 +45,7 @@ Visual Studio Code 可與 [Azure Functions Core 工具](https://learn.microsoft.
 
 6. 輸入連線資訊
 
-![](https://github.com/daniel-qa/Azure/blob/main/PIC/%E8%BC%B8%E5%85%A5%E9%80%A3%E7%B7%9A%E8%B3%87%E8%A8%8A.png?raw=true)
+![](https://github.com/daniel-qa/Azure/blob/main/PIC/%E9%80%A3%E6%8E%A5%E5%AD%97%E4%B8%B2.png?raw=true)
 
 
 SAS URL 格式範例
