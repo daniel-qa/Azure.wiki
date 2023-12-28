@@ -16,16 +16,17 @@ https://xxx.blob.core.windows.net?sv=UuzhBEyMdMS%2BVf2zp6vZO5...;BlobEndpoint=ht
 
 端點 (BlobEndpoint)
 
+```
 
 ***
 
-```
 不行的話，試試連接字串;或多試試其他選項
 ```
 可以使用 [Azure 儲存體總管](https://storageexplorer.com/)，輸入 SAS 來連線 Azure Blob 。
 ```
-## [Azure Blob Storage 基本介紹](https://github.com/daniel-qa/Azure/wiki/Azure-Blob-Storage-%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9)
+***
 
+## [Azure Blob Storage 基本介紹](https://github.com/daniel-qa/Azure/wiki/Azure-Blob-Storage-%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9)
 
 ## 存取 Azure Blob Storage
 
