@@ -71,7 +71,10 @@ sv=2023-01-03....  : SharedAccessSignature
 
 
 ***
-## 參考:
+
+> 下面是 SAS URL 的參數參考，一般直接使用連接字串就可以
+
+##  參考:
 
 
 * [**共用存取簽章（SAS）**](https://learn.microsoft.com/zh-tw/azure/storage/blobs/quickstart-storage-explorer#generate-a-shared-access-signature)
