@@ -39,9 +39,9 @@ Visual Studio Code 可與 [Azure Functions Core 工具](https://learn.microsoft.
 
 ![](https://github.com/daniel-qa/Azure/blob/main/PIC/%E9%81%B8%E5%8F%96%E8%B3%87%E6%BA%90-%E5%84%B2%E5%AD%98%E9%AB%94%E5%B8%B3%E6%88%B6%E6%88%96%E6%9C%8D%E5%8B%99.png?raw=true)
 
-5 . 「選取連線方法」- -共用存取簽章(SAS)
+5 . 「選取連線方法」- 連接字串(金鑰或SAS))
 
-![](https://github.com/daniel-qa/Azure/blob/main/PIC/%E9%81%B8%E5%8F%96%E9%80%A3%E7%B7%9A%E6%96%B9%E6%B3%95-%E5%85%B1%E7%94%A8%E5%AD%98%E5%8F%96%E7%B0%BD%E7%AB%A0%20URL%20(SAS).png?raw=true)
+![](https://github.com/daniel-qa/Azure/blob/main/PIC/%E9%80%A3%E6%8E%A5%E5%AD%97%E4%B8%B2(%E9%87%91%E9%91%B0%E6%88%96SAS).png?raw=true)
 
 6. 輸入連線資訊
 
