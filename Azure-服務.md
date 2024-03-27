@@ -14,3 +14,8 @@ Microsoft Negotiate 是 SSP ([安全性支援提供者](https://learn.microsoft.
 安全性支援提供者介面 (SSPI)。
 
 SSPI 可以讓應用程式使用電腦或網路上提供的多種安全性模型，而不必變更安全性系統的介面。
+
+* **SSP**
+
+
+(SSP) 動態連結程式庫 (DLL) ，讓一或多個安全性套件可供應用程式使用，以實作 SSPI。
