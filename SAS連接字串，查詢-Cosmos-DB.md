@@ -5,6 +5,18 @@
 
 確保您已經擁有有效的 SAS 連接字串。SAS 連接字串通常包括 **AccountEndpoint** 和 **AccountKey**，以及可能的其他參數（例如，Permission 和 Expiry）。
 
+* 四個重要參數
+
+endpoint
+
+Primary Key  
+
+database-id
+
+container-id
+
+
+
 ## 2. 設定 Cosmos DB 客戶端
 
 使用 SAS 連接字串連接 Cosmos DB。SAS 連接字串的一部分會用於構造 Cosmos DB 客戶端。
