@@ -1,22 +1,14 @@
 # Azure Blob Storage
 
+* SAS 連接字串，可以存取 Blob
 
-```
-連接字串，可以存取整個 Blob
+1 . 登入 Azure 帳戶
 
-可以連接，和讀取，但下載有問題
+2 . 選擇 儲存體帳戶 選項
 
-故使用「Blob 容器和目錄」的選項
+3 . 連接字串 ， 直接貼上 SAS 字串 
 
-並使用 SAS URL 的進行連接 Blob
 
-SAS URL, 需拆成為特殊格式
-
-https://xxx.blob.core.windows.net?sv=UuzhBEyMdMS%2BVf2zp6vZO5...;BlobEndpoint=https://xxx.blob.core.windows.net/; 
-
-端點 (BlobEndpoint)
-
-```
 
 ***
 
