@@ -1,6 +1,6 @@
 # Azure Blob Storage
 
-* SAS 連接字串，可以存取 Blob ( 使用 Azure Storage Explorer )
+* SAS 連接字串，可以存取 Blob ( 使用 **Azure Storage Explorer** )
 
 1 . 登入 Azure 帳戶
 
