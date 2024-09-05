@@ -1,5 +1,5 @@
 
- * **Cosmos DB Endpoint URL**，類似於 **https://your-cosmosdb-account.documents.azure.com:443/**。
+ * **Cosmos DB Endpoint URL**，類似於 https://your-cosmosdb-account.documents.azure.com:443/。
 
 
 ***
