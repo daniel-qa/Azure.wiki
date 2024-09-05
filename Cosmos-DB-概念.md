@@ -1,3 +1,9 @@
+
+ * **Cosmos DB Endpoint URL**，類似於 **https://your-cosmosdb-account.documents.azure.com:443/**。
+
+
+***
+
 # Cosmos DB 概念
 
 **真實世界中，資料查詢(讀取)與寫入的比例並不等**。例如，台灣前陣子的口罩銷售地圖這類的應用，很明顯**查詢的需求遠高於更新(寫入)**，大部分的全球化應用都有類似的情境。而傳統的資料庫程式設計，卻往往將讀取和寫入設計成同樣的工作通道(例如同樣的db access connection)。
