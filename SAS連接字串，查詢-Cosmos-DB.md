@@ -76,3 +76,75 @@ public class MyItem
 }
 
 ```
+
+
+* 使用 JObject
+
+```
+using System;
+using Microsoft.Azure.Cosmos;
+using System.Threading.Tasks;
+using Newtonsoft.Json.Linq;
+using Newtonsoft.Json;
+
+namespace MyCosmosDB
+{
+    internal class Program
+    {
+
+        private static readonly string endpointUri = "https://teammodel-xxx.documents.azure.com:443/";  
+        private static readonly string primaryKey = "xxZpKnWxxxxxxxxxxxxxxxxBA481dKA==";
+        private static readonly string databaseId = "MyDB";
+        private static readonly string containerId = "ID";
+
+        private static CosmosClient cosmosClient;
+        private static Database database;
+        private static Container container;
+
+        static void Main(string[] args)
+        {
+            var cosmosClientOptions = new CosmosClientOptions
+            {
+                // 可選項目：配置客戶端選項
+            };
+
+            //cosmosClient = new CosmosClient(endpointUri, primaryKey, cosmosClientOptions);
+            //database = cosmosClient.GetDatabase(databaseId);
+            //container = database.GetContainer(containerId);
+
+
+            cosmosClient = new CosmosClient(endpointUri, primaryKey);
+            container = cosmosClient.GetDatabase(databaseId).GetContainer(containerId);
+
+
+            QueryItemsAsync();
+        }
+
+        private static void QueryItemsAsync()
+        {
+            var sqlQueryText = "SELECT * FROM c WHERE c.id = '123456'";
+
+
+            QueryDefinition queryDefinition = new QueryDefinition(sqlQueryText);
+            FeedIterator<JObject> queryResultSetIterator = container.GetItemQueryIterator<JObject>(queryDefinition);
+
+            while (queryResultSetIterator.HasMoreResults)
+            {
+
+                // JObject
+
+                FeedResponse<JObject> currentResultSet = queryResultSetIterator.ReadNextAsync().Result;
+                // Print raw JSON string of each item
+                foreach (JObject item in currentResultSet)
+                {
+                    string json = item.ToString(Formatting.Indented);
+                    Console.WriteLine($"Item found: {json}");
+                }
+            }
+
+        }
+    }
+
+}
+```
+
