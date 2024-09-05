@@ -3,6 +3,8 @@
 
 * 每個數據庫的名稱就是 databaseId
 
+* **JObject**：使用 JObject 可以更**靈活地處理 JSON 數據，特別是當您不知道具體數據結構時**。
+
 ***
 
 # Cosmos DB 概念
