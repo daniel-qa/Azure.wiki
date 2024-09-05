@@ -1,6 +1,7 @@
 
- * **Cosmos DB Endpoint URL**，類似於 https://your-cosmosdb-account.documents.azure.com:443/。
+* **Cosmos DB Endpoint URL**，類似於 https://your-cosmosdb-account.documents.azure.com:443/。
 
+* 每個數據庫的名稱就是 databaseId
 
 ***
 
