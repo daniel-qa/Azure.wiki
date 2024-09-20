@@ -33,8 +33,7 @@ WithParameter("@key", tmids) 用於將 tmids 列表作為查詢參數傳遞。
 ```
 await foreach (var item in cosmosClientCsv2
     .GetContainer("Core", "ID2")
-    .GetItemQueryStreamIteratorQuery(query, requestOptions: new QueryRequestOptions()
-   { PartitionKey = new PartitionKey("base") }))
+    .GetItemQueryStreamIteratorQuery(query, requestOptions: new QueryRequestOptions(){ PartitionKey = new PartitionKey("base") }))
 ```
 
 這段代碼**從 Cosmos DB 的 Core 容器中的 ID2 查詢資料**。
