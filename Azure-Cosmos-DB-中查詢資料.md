@@ -1,13 +1,18 @@
 # Azure Cosmos DB 中查詢資料
 
-這段代碼的目的是從 Azure Cosmos DB 中查詢資料，並將結果存儲到一個字典中。讓我們逐步解析：
+從 Azure Cosmos DB 中查詢資料，並將結果存儲到一個字典中。
 
-字典初始化：
+讓我們逐步解析：
 
-csharp
-複製程式碼
+* **字典初始化**：
+
+```
 Dictionary<string, TmidStics> tmidDic = new();
-這行代碼創建了一個名為 tmidDic 的字典，鍵為 string 類型，值為 TmidStics 類型。這將用於存儲查詢結果。
+```
+
+這行代碼**創建了一個名為 tmidDic 的字典，鍵為 string 類型，值為 TmidStics 類型**。這將用於存儲查詢結果。
+
+
 查詢定義：
 
 csharp
