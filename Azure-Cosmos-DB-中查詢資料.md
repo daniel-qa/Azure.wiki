@@ -41,5 +41,9 @@ await foreach (var item in cosmosClientCsv2
 **GetItemQueryStreamIteratorQuery 方法會返回一個流的迭代器，用於逐個獲取查詢結果**。
 
 **PartitionKey 被設置為 "base"，這是用於分區的鍵**。
-總結
-這段代碼的目的是從 Azure Cosmos DB 中查詢特定的資料（如 id 和 mobile），並將查詢結果準備存儲到字典中。使用了 Azure Cosmos DB 的 SQL 查詢語法和流式迭代器以便於處理大量數據。
+
+* 總結
+
+**這段代碼的目的是從 Azure Cosmos DB 中查詢特定的資料（如 id 和 mobile），並將查詢結果準備存儲到字典中**。
+
+使用了 Azure Cosmos DB 的 SQL 查詢語法和流式迭代器以便於處理大量數據。
