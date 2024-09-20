@@ -16,7 +16,9 @@ Dictionary<string, TmidStics> tmidDic = new();
 
 ```
 QueryDefinition query =
-    new QueryDefinition(@"SELECT c.id, c.name, c.picture, c.mobile, c.mail, c.lang, c.wechat, c.facebook, c.google, c.ding, c.apple, c.educloudtw, c.ts FROM c WHERE (ARRAY_CONTAINS(@key, c.id) OR ARRAY_CONTAINS(@key, c.mobile))")
+    new QueryDefinition(@"SELECT c.id, c.name, c.picture, c.mobile, c.mail, 
+      c.lang, c.wechat, c.facebook, c.google, c.ding, c.apple, c.educloudtw, c.ts 
+    FROM c WHERE (ARRAY_CONTAINS(@key, c.id) OR ARRAY_CONTAINS(@key, c.mobile))")
     .WithParameter("@key", tmids);
 ```
 
