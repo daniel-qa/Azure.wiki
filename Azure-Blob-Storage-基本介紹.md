@@ -1,5 +1,6 @@
 # Azure Blob Storage 基本介紹
 
+[#](https://azure.microsoft.com/zh-tw/products/storage/blobs)
 
 https://xenby.com/b/238-%E6%95%99%E5%AD%B8-azure-blob-storage-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E5%89%B5%E5%BB%BA%E7%AF%87
 
