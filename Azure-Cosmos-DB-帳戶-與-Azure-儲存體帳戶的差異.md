@@ -9,4 +9,4 @@
 | **使用案例** | 交易型應用程式、即時分析、物聯網數據 | 大型檔案儲存、備份、日誌、靜態網站 |
 
 
-[https://learn.microsoft.com/zh-tw/azure/cosmos-db/resource-model](https://learn.microsoft.com/zh-tw/azure/cosmos-db/resource-model)
+[Azure Cosmos DB 中的資料庫、容器和項目](https://learn.microsoft.com/zh-tw/azure/cosmos-db/resource-model)
