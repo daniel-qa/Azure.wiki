@@ -29,7 +29,7 @@
 
 開發人員在使用上也很簡單，只需要**建立一組 CosmosDB Account**，就可以**建立多個 Database以及 Container (類似關聯式資料庫的 ata Table)**。
 
-**CosmosDB 的資料 item的 store是以 JSON的形式保存，而查詢也可以透過"類似"SQL方式的語法。**
+* **CosmosDB 的資料 item的 store是以 JSON的形式保存，而查詢也可以透過"類似"SQL方式的語法。**
 
 
 ***
