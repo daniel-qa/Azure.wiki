@@ -1,6 +1,6 @@
 # COSMOS DB 查詢語法
 
-* 1 . STARTSWITH() - 字串開頭匹配
+* **1 . STARTSWITH() - 字串開頭匹配**
 
 用來檢查字串是否以指定的子字串開頭。
 
@@ -8,7 +8,7 @@
 SELECT * FROM c WHERE STARTSWITH(c.code, 'BI')
 ```
 
-* 2 . CONTAINS() - 字串包含匹配
+* **2 . CONTAINS() - 字串包含匹配**
 
 檢查字串是否包含指定的子字串。
 
@@ -16,7 +16,7 @@ SELECT * FROM c WHERE STARTSWITH(c.code, 'BI')
 SELECT * FROM c WHERE CONTAINS(c.code, 'Notice')
 ```
 
-* 3 . ENDSWITH() - 字串結尾匹配
+* **3 . ENDSWITH() - 字串結尾匹配**
 
 檢查字串是否以指定的子字串結尾。
 
