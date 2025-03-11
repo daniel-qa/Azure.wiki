@@ -1,1 +1,1 @@
-* [COSMOS DB]()
+* [COSMOS DB](https://github.com/daniel-qa/Azure/wiki/Cosmos-DB)
