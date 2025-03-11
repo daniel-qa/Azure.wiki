@@ -7,3 +7,6 @@
 | **API** | SQL、MongoDB、Cassandra、Table、Gremlin API | Blob、File、Table、Queue API |
 | **全球分佈** | 內建全球分佈，支援多區域讀寫 | 透過 GRS（地理冗餘儲存）提供異地備援 |
 | **使用案例** | 交易型應用程式、即時分析、物聯網數據 | 大型檔案儲存、備份、日誌、靜態網站 |
+
+
+[https://learn.microsoft.com/zh-tw/azure/cosmos-db/resource-model](https://learn.microsoft.com/zh-tw/azure/cosmos-db/resource-model)
