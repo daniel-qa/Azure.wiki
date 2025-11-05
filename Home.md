@@ -1,3 +1,13 @@
+* Cosmos DB 和 Blob
+
+| 服務           | 第一層             | 第二層       | 第三層       | 最底層           |
+| ------------ | --------------- | --------- | --------- | ------------- |
+| Cosmos DB    | Account         | Database  | Container | Item/Document |
+| Blob Storage | Storage Account | Container | Blob      | –             |
+
+
+
+
 
 * [Azure Blob Storage](https://github.com/daniel-qa/Azure/wiki/Azure-Blob-Storage)
 
