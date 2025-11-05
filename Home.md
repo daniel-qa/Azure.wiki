@@ -1,3 +1,9 @@
+### 分區鍵
+
+查詢現有容器的分區鍵(**Partition key**)：
+
+在 Data Explorer 點進 Container → Settings → Partition key。
+
 ### Cosmos DB 和 Blob
 
 | 服務           | 第一層             | 第二層       | 第三層       | 最底層           |
