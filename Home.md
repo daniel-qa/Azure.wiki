@@ -25,6 +25,10 @@ await foreach (var item in container.GetItemQueryIteratorQuery<dynamic>(
 }
 ```
 
+**SQL 選資料內容**
+
+**QueryRequestOptions 決定查哪個分區**
+
 
 ### 分區鍵
 
