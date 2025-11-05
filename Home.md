@@ -1,3 +1,31 @@
+
+* 查詢範例
+
+```
+// 1️⃣ 取得容器
+var container = cosmosClient.GetContainer("MyDatabase", "MyContainer");
+
+// 2️⃣ 建立查詢語句
+var query = new QueryDefinition(
+    "SELECT VALUE c FROM c WHERE c.type = @type"
+).WithParameter("@type", "share");
+
+// 3️⃣ 指定查詢屬性（Partition Key）
+var options = new QueryRequestOptions
+{
+    PartitionKey = new PartitionKey("Share-public-1234")
+};
+
+// 4️⃣ 執行查詢
+await foreach (var item in container.GetItemQueryIteratorQuery<dynamic>(
+    query,
+    requestOptions: options))
+{
+    Console.WriteLine(item);
+}
+```
+
+
 ### 分區鍵
 
 查詢現有容器的分區鍵(**Partition key**)：
