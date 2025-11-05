@@ -2,8 +2,8 @@
 
 | 服務           | 第一層             | 第二層       | 第三層       | 最底層           |
 | ------------ | --------------- | --------- | --------- | ------------- |
-| Cosmos DB    | Account         | Database  | Container | Item/Document |
-| Blob Storage | Storage Account | Container | Blob      | –             |
+| Cosmos DB    | Account         | **Database**  | **Container** | **Item/Document** |
+| Blob Storage | Storage Account | **Container** | **Blob**      | –             |
 
 
 
