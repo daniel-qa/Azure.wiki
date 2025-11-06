@@ -1,4 +1,7 @@
 
+* [**Cosmos DB 語法**](https://github.com/daniel-qa/Azure/wiki/Cosmos-DB-%E8%AA%9E%E6%B3%95)
+
+
 * 查詢範例
 
 ```
