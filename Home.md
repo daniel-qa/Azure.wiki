@@ -7,7 +7,7 @@
 
 ```
 // 初始化分享列表，用於存儲查詢結果
-    List<Share> shares = new List<Share>();
+List<Share> shares = new List<Share>();
 
 // 取得教師編碼（必填）
 if (!request.TryGetProperty("code", out JsonElement code)) { return BadRequest(); }
