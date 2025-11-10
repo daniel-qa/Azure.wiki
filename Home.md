@@ -6,6 +6,9 @@
 直接使用 queryText 查詢
 
 ```
+// 初始化分享列表，用於存儲查詢結果
+    List<Share> shares = new List<Share>();
+
 await foreach (var item in client
     .GetContainer(Constant.TEAMModelOS, "Teacher")
     .GetItemQueryIteratorSql<Share>(
