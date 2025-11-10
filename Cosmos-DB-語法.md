@@ -22,8 +22,6 @@ StringBuilder queryText = new StringBuilder("SELECT * FROM c WHERE c.pk = 'Share
 
 // 5. 增加查詢條件
 // 限制 issuer 為指定的教師編碼
-// $ 告訴編譯器：這是一個插值字串，可以直接用 {變數} 放變數
-// 不用再分段用 + 拼接，程式碼更乾淨、易讀，也不容易忘了加單引號或空格
 queryText.Append($" AND c.issuer = '{code.GetString()}'");
 
 // 6. 執行查詢並收集結果（不使用 PartitionKey）
