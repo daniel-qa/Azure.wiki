@@ -48,7 +48,7 @@ await foreach (var item in client
         queryText: "SELECT * FROM c WHERE c.pk = 'Share'",
         requestOptions: new QueryRequestOptions()
         {
-            PartitionKey = new PartitionKey($"Share-{type}-{code}")
+            PartitionKey = new PartitionKey($"Share-{type}-{code}")   // 使用 PartitionKey 精準定位分區，提高效能
         }))
 {
     shares.Add(item);
