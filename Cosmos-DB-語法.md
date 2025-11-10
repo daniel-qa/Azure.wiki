@@ -1,6 +1,15 @@
 語法
 
 ```
+// 限制 issuer 為指定的教師編碼
+queryText.Append($" AND c.issuer = '{code.GetString()}'");
+```
+                
+**$ 告訴編譯器：這是一個 插值字串，可以直接用 {變數} 放變數。**
+
+**不用再分段用 + 拼接，程式碼更乾淨、易讀，也不容易忘了加單引號或空格。**
+
+```
 SELECT * FROM c WHERE c.pk = "Share" AND c.issuer = "1629875867"
 ```
 
