@@ -27,11 +27,10 @@ await foreach (var item in client
     shares.Add(item); // 將查詢結果加入列表
 }
 
-// 7. 返回查詢結果
+// 返回查詢結果
 return Ok(new { shares = shares });
-
 ```
-
+***
 
 * 比較好看的寫法
 
