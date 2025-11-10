@@ -15,8 +15,7 @@ var client = _azureCosmos.GetCosmosClient();
 // 組 SQL 查詢語句
 StringBuilder queryText = new StringBuilder("SELECT * FROM c WHERE c.pk = 'Share'");
 
-// 增加查詢條件
-// 限制 issuer 為指定的教師編碼
+// 增加查詢條件，限制 issuer 為指定的教師編碼
 queryText.Append($" AND c.issuer = '{code.GetString()}'");
 
 // 執行查詢並收集結果（不使用 PartitionKey）
