@@ -29,6 +29,7 @@ await foreach (var item in client
 
 * 查詢範例
 
+PK 只能用完整、準確、無偏差的值，Cosmos 不陪你模糊、也不會腦補
 ```
 // 1️⃣ 取得容器
 var container = cosmosClient.GetContainer("MyDatabase", "MyContainer");
