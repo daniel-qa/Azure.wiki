@@ -5,7 +5,7 @@
 container.ReadItemAsync(id, new PartitionKey(pkValue))
 ```
 
-* 效率等級
+* 效率程度
 
 | 查詢方式                   | 快？      | 走索引？        | RU 代價 |
 | ---------------------- | ------- | ----------- | ----- |
