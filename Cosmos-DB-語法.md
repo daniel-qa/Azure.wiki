@@ -1,5 +1,7 @@
 語法
 
+* 增加查詢條件
+
 ```
 // 限制 issuer 為指定的教師編碼
 queryText.Append($" AND c.issuer = '{code.GetString()}'");
@@ -9,6 +11,7 @@ queryText.Append($" AND c.issuer = '{code.GetString()}'");
 
 **不用再分段用 + 拼接，程式碼更乾淨、易讀，也不容易忘了加單引號或空格。**
 
+* 基本格式
 ```
 SELECT * FROM c WHERE c.pk = "Share" AND c.issuer = "1629875867"
 ```
