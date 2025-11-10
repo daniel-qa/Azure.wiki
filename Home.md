@@ -31,27 +31,32 @@ await foreach (var item in client
 
 PK 只能用完整、準確、無偏差的值，Cosmos 不陪你模糊、也不會腦補
 ```
-// 1️⃣ 取得容器
-var container = cosmosClient.GetContainer("MyDatabase", "MyContainer");
+// 取得必填參數
+if (!request.TryGetProperty("code", out JsonElement code)) return BadRequest();
+if (!request.TryGetProperty("type", out JsonElement type)) return BadRequest();
 
-// 2️⃣ 建立查詢語句
-var query = new QueryDefinition(
-    "SELECT VALUE c FROM c WHERE c.type = @type"
-).WithParameter("@type", "share");
+// 初始化分享列表
+List<Share> shares = new List<Share>();
 
-// 3️⃣ 指定查詢屬性（Partition Key）
-var options = new QueryRequestOptions
+// 取得 Cosmos DB 客戶端
+var client = _azureCosmos.GetCosmosClient();
+
+// 執行查詢
+await foreach (var item in client
+    .GetContainer(Constant.TEAMModelOS, "Teacher")
+    .GetItemQueryIteratorSql<Share>(
+        queryText: "SELECT * FROM c WHERE c.pk = 'Share'",
+        requestOptions: new QueryRequestOptions()
+        {
+            PartitionKey = new PartitionKey($"Share-{type}-{code}")
+        }))
 {
-    PartitionKey = new PartitionKey("Share-public-1234")
-};
-
-// 4️⃣ 執行查詢
-await foreach (var item in container.GetItemQueryIteratorQuery<dynamic>(
-    query,
-    requestOptions: options))
-{
-    Console.WriteLine(item);
+    shares.Add(item);
 }
+
+// 返回結果
+return Ok(new { shares = shares });
+
 ```
 
 **SQL 選資料內容**
