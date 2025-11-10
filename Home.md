@@ -3,6 +3,8 @@
 
 * 範例: (不加 PartitionKey)
 
+直接使用 queryText 查詢
+
 ```
 await foreach (var item in client
     .GetContainer(Constant.TEAMModelOS, "Teacher")
