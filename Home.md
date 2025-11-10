@@ -9,6 +9,13 @@
 // 初始化分享列表，用於存儲查詢結果
     List<Share> shares = new List<Share>();
 
+// 取得教師編碼（必填）
+if (!request.TryGetProperty("code", out JsonElement code)) { return BadRequest(); }
+
+// 取得類型（必填）：coedit/share
+if (!request.TryGetProperty("type", out JsonElement type)) { return BadRequest(); }
+                
+
 await foreach (var item in client
     .GetContainer(Constant.TEAMModelOS, "Teacher")
     .GetItemQueryIteratorSql<Share>(
