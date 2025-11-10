@@ -1,6 +1,19 @@
 
 * [**Cosmos DB 語法**](https://github.com/daniel-qa/Azure/wiki/Cosmos-DB-%E8%AA%9E%E6%B3%95)
 
+* 範例: (不加 PartitionKey)
+
+```
+await foreach (var item in client
+    .GetContainer(Constant.TEAMModelOS, "Teacher")
+    .GetItemQueryIteratorSql<Share>(
+        queryText: "SELECT * FROM c WHERE STARTSWITH(c.code, \"Share-share-\")"
+    ))
+{
+    shares.Add(item);
+}
+```
+
 
 * 查詢範例
 
